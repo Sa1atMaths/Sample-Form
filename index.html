@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample Form</title>
+</head>
+<body>
+
+<form>
+    <!-- Name -->
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name"><br><br>
+
+    <!-- City -->
+    <label for="city">City:</label><br>
+    <input type="text" id="city" name="city"><br><br>
+
+    <!-- Birth Date -->
+    <label for="birthdate">Birth Date:</label><br>
+    <input type="date" id="birthdate" name="birthdate"><br><br>
+
+    <!-- Birth Time -->
+    <label for="birthtime">Birth Time:</label><br>
+    <input type="time" id="birthtime" name="birthtime"><br><br>
+
+    <!-- Mobile Number -->
+    <label for="mobile">Mobile No:</label><br>
+    <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" placeholder="10-digit number"><br><br>
+
+    <!-- Preference Veg/Non-Veg (Only one) -->
+    <label>Preference:</label><br>
+    <input type="radio" id="veg" name="preference" value="Veg">
+    <label for="veg">Veg</label><br>
+    <input type="radio" id="nonveg" name="preference" value="Non Veg">
+    <label for="nonveg">Non Veg</label><br><br>
+
+    <!-- Languages Known (Multiple) -->
+    <label>Languages Known:</label><br>
+    <input type="checkbox" id="hindi" name="languages" value="Hindi">
+    <label for="hindi">Hindi</label><br>
+
+    <input type="checkbox" id="gujarati" name="languages" value="Gujarati">
+    <label for="gujarati">Gujarati</label><br>
+
+    <input type="checkbox" id="marathi" name="languages" value="Marathi">
+    <label for="marathi">Marathi</label><br>
+
+    <input type="checkbox" id="english" name="languages" value="English">
+    <label for="english">English</label><br>
+
+    <input type="checkbox" id="sanskrit" name="languages" value="Sanskrit">
+    <label for="sanskrit">Sanskrit</label><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
